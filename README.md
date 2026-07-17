@@ -5,18 +5,18 @@
 
 > Creative cyber tinkerer • blending physical pentests with software craft and network sorcery
 
-[![Status](https://img.shields.io/badge/status-active-brightgreen.svg)]() 
-[![Cyber Security](https://img.shields.io/badge/%E2%9A%A1%20Cyber%20Security-ON-red.svg)]()
-[![Physical Pentesting](https://img.shields.io/badge/Physical%20Pentesting-Hands-on-orange.svg)]()
-[![Networking](https://img.shields.io/badge/Networking-Stack%20Ninja-blue.svg)]()
-[![Software Dev](https://img.shields.io/badge/Software%20Development-Engineer-blueviolet.svg)]()
-[![Web Dev](https://img.shields.io/badge/Web%20Development-Frontend/%20Backend-lightgrey.svg)]()
+![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
+![Cyber Security](https://img.shields.io/badge/%E2%9A%A1%20Cyber%20Security-ON-red.svg)
+![Physical Pentesting](https://img.shields.io/badge/Physical%20Pentesting-Hands-on-orange.svg)
+![Networking](https://img.shields.io/badge/Networking-Stack%20Ninja-blue.svg)
+![Software Dev](https://img.shields.io/badge/Software%20Development-Engineer-blueviolet.svg)
+![Web Dev](https://img.shields.io/badge/Web%20Development-Frontend/%20Backend-lightgrey.svg)
 
 ---
 
 <!-- Profile intro / hero -->
 <p align="left">
-  <img align="left" width="64" alt="python" src="https://camo.githubusercontent.com/863de3ca25df4f83208f6a593531a50163d44016986ea529a8b06af592a4f972/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f707974686f6e2d2532333134333534432e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d707974686f6e266c6f676f436f6c6f723d7768697465" />
+  <img align="left" width="64" alt="python" src="https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white" />
   <em>Think like an attacker, build like an engineer.</em>
 </p>
 
@@ -37,13 +37,13 @@ I’m Firdaus (Kurdt / FakeRandomGuy) — a creative-minded security explorer. I
 ---
 
 ## Top skills & tech stack
-[![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)]()
-[![C](https://img.shields.io/badge/C-%23007ACC.svg?style=for-the-badge&logo=c&logoColor=white)]()
-[![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)]()
-[![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)]()
-[![Shell](https://img.shields.io/badge/Shell-%23007ACC.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)]()
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)]()
-[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)]()
+![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-%23007ACC.svg?style=for-the-badge&logo=c&logoColor=white)
+![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-%23007ACC.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 Other focus areas:
 - Low-level tooling & reverse engineering basics
